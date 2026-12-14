@@ -4,7 +4,25 @@ Egy forgatható földgömb, amelyen egy csúszkával végig lehet követni, hogy
 
 Minden adat a mappában van, ezért az alkalmazás **internet nélkül is működik**, és nem kell hozzá semmit telepíteni.
 
-## Indítás
+## Online változat
+
+Az alkalmazás nyilvánosan elérhető, bárki megnyithatja: **https://sgyore.github.io/evolucio/**
+
+A forráskód tárolója: https://github.com/sgyore/evolucio
+
+### Fejlesztés folytatása
+
+A munkapéldány a `D:\evolucio` mappa. Változtatás után a módosítást így lehet feltölteni (vagy kérd meg a Claude-ot, hogy tegye meg):
+
+```powershell
+git add -A
+git commit -m "Rövid leírás a változtatásról"
+git push
+```
+
+Feltöltés után kb. egy perc, és a változás megjelenik az online változatban is. A GitHub minden korábbi változatot megőriz, így bármikor vissza lehet állni egy régebbire.
+
+## Indítás a saját gépen
 
 **Kattints duplán az `index.html` fájlra.** Megnyílik a böngészőben (Chrome, Edge vagy Firefox ajánlott). Ennyi.
 
